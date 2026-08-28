@@ -1,0 +1,17 @@
+{
+  "id": "minimax-h3-mmh3_043",
+  "slug": "add-a-teammate-in-uniform-minimax-h3",
+  "title": "Add A Teammate In Uniform",
+  "category": "Character & Object Editing",
+  "tags": [],
+  "model": "minimax-h3",
+  "domain": "video",
+  "inputMode": "text_to_video",
+  "prompt": "Add a person wearing the same team uniform on the left side of the frame, with movements consistent with the others.",
+  "variables": [],
+  "referenceImageCount": 0,
+  "source": {
+    "caseUrl": "https://imagepromptgallery.com/models/minimax-h3/prompts",
+    "attribution": "Atlas Cloud Prompt Library"
+  }
+}

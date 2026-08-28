@@ -1,0 +1,17 @@
+{
+  "id": "minimax-h3-mmh3_026",
+  "slug": "2d-hand-drawn-dog-reaction-game-minimax-h3",
+  "title": "2D Hand-Drawn Dog Reaction Game",
+  "category": "Digital & Game Creative",
+  "tags": [],
+  "model": "minimax-h3",
+  "domain": "video",
+  "inputMode": "single_image_to_video",
+  "prompt": "$f",
+  "variables": [],
+  "referenceImageCount": 4,
+  "source": {
+    "caseUrl": "https://imagepromptgallery.com/models/minimax-h3/prompts",
+    "attribution": "Atlas Cloud Prompt Library"
+  }
+}

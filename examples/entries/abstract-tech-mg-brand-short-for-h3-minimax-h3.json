@@ -1,0 +1,17 @@
+{
+  "id": "minimax-h3-mmh3_014",
+  "slug": "abstract-tech-mg-brand-short-for-h3-minimax-h3",
+  "title": "Abstract Tech MG Brand Short For H3",
+  "category": "Motion Graphics & VFX",
+  "tags": [],
+  "model": "minimax-h3",
+  "domain": "video",
+  "inputMode": "single_image_to_video",
+  "prompt": "$b",
+  "variables": [],
+  "referenceImageCount": 2,
+  "source": {
+    "caseUrl": "https://imagepromptgallery.com/models/minimax-h3/prompts",
+    "attribution": "Atlas Cloud Prompt Library"
+  }
+}

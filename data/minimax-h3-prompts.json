@@ -1,0 +1,705 @@
+[
+  {
+    "id": "minimax-h3-mmh3_002",
+    "slug": "epic-sci-fi-trailer-transitions-minimax-h3",
+    "title": "Epic Sci-Fi Trailer Transitions",
+    "category": "Other Inspiration",
+    "tags": [
+      "Brand Film & Cinematic"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Faster rhythm, grand but not dragging. Quick hard cuts, bridge vibrations, intense light flashes, short black screens, jump shock transitions. Text is movie trailer-style wide letter-spacing title packaging, font not pure white, should have restrained glow and texture, faint edge glow. Text animations include fading in from deep space darkness, being swept by starlight, letter-spacing expansion, motion trails, faint glow, black screen flashes. (Not a complete prompt, details can be added independently)",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/epic-sci-fi-trailer-transitions-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_003",
+    "slug": "cinematic-portal-to-the-stars-minimax-h3",
+    "title": "Cinematic Portal To The Stars",
+    "category": "Other Inspiration",
+    "tags": [
+      "Brand Film & Cinematic"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Realistic cinematic feel, high-contrast lighting, tight rhythm. Image 1 serves as overall atmosphere and style reference. Image 2 serves as main character reference. Shot 1 — Ultra-wide establishing shot. A huge circular cosmic portal almost fills the frame, the person is just a very small silhouette in front of it, standing at the lower right of the frame. The ground is wet and reflective, the portal's center is pure darkness. The camera slowly pushes forward. A large title fades in from the dark edge, blurry first then clear: \"THE STARS WERE LISTENING\" font extremely narrow, heavy, all caps, dark red mixed with rust red, with slight grain and foggy edges. Audio: Deep low-frequency pulse, distant metal faintly vibrating, a light hit when the text becomes clear. → Hard cut. (Not a complete prompt, details can be added independently)",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/cinematic-portal-to-the-stars-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_004",
+    "slug": "desert-fashion-campaign-with-retro-car-minimax-h3",
+    "title": "Desert Fashion Campaign With Retro Car",
+    "category": "Other Inspiration",
+    "tags": [
+      "Brand Film & Cinematic"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Produce a 16:9 horizontal high-end fashion brand video. The overall atmosphere, scenes, and film texture reference Image 1; the bag asset references Image 3; the character asset references Image 2; the brand ending logo references Image 4. This is a fashion campaign selling clothes and bags. The overall temperament should be high-end, cool, restrained, but the editing should not be boring; it should be more agile and have a fashionable rhythm. Do not make it like an ordinary drama or an e-commerce advertisement. The core story is still very simple: by a desert road and a retro car, a woman returns to the rear of the car, opens the trunk, takes out a black bag, shares a moment of quiet connection with a man standing by the car, and then she leaves with the bag. The bag and clothing should naturally integrate into the character's actions, becoming part of the character's temperament.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/desert-fashion-campaign-with-retro-car-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_005",
+    "slug": "night-fire-fashion-short-with-vhs-glitches-minimax-h3",
+    "title": "Night Fire Fashion Short With VHS Glitches",
+    "category": "Other Inspiration",
+    "tags": [
+      "Brand Film & Cinematic"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Image 1 is the reference for overall texture and atmosphere, Image 2 is the reference for character appearance. Generate a 15-second 16:9 horizontal trendy fashion short. Maintain character consistency: platinum blonde hair, narrow black retro sunglasses, black high-gloss patent leather trench coat, cool and confident fashion expression, orange reflections of firelight on the leather coat surface. The overall style is a film fast-cut fashion advertisement, integrating night fire scene, black smoke, orange-red flames, VHS glitches, CCTV broadcast interruption, 90s analog film grain, scan lines, chromatic aberration, light leaks, flash white transitions, and slight screen shake.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/night-fire-fashion-short-with-vhs-glitches-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_007",
+    "slug": "evening-kitchen-glow-animation-fusion-minimax-h3",
+    "title": "Evening Kitchen Glow Animation Fusion",
+    "category": "Other Inspiration",
+    "tags": [
+      "Visual Creative & Packaging"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "text_to_video",
+    "prompt": "15-second, 16:9 horizontal video. An image that fuses live-action footage of a small kitchen at dusk with hand-drawn glowing animation. The last rays of the setting sun linger by the window, in a kitchen full of life with an old wooden table, a half-washed mug, a slightly foggy glass bottle, and a hanging dishcloth. The shot has subtle hand tremors as if filmed one-handed with a smartphone, hesitation during close-up focusing, exposure fluctuations from backlighting, and slightly rough noise in the shadows. Do not look meticulously arranged like a commercial; instead, present a natural quality as if hurriedly filming an incredible event at home. Prohibit huge eyes, split mouths, fangs, intimidation, pouncing actions, sudden black screens, and jump scares. Sound uses only indoor kitchen ambient noise, dishcloth friction, slight mug clinking, faucet water drips, the photographer's footsteps and light breathing, and the hand-drawn creature's soft electronic sounds and tiny cries.",
+    "variables": [],
+    "referenceImageCount": 0,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/evening-kitchen-glow-animation-fusion-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_008",
+    "slug": "late-night-laundromat-glow-animation-mix-minimax-h3",
+    "title": "Late-Night Laundromat Glow Animation Mix",
+    "category": "Other Inspiration",
+    "tags": [
+      "Visual Creative & Packaging"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "text_to_video",
+    "prompt": "15-second, 16:9 horizontal short video. Live-action footage of a late-night laundromat scene, fused with hand-drawn glowing animation in a mixed image. A small self-service laundromat, fluorescent lights flickering slightly, with running washing machines, plastic laundry baskets, an old bench, a sock scattered on the floor; the overall space is quiet with a faint nostalgic atmosphere. Handheld smartphone one-handed shooting texture, noticeable image shake; white fluorescent lights cause exposure to flicker; glass surfaces have environmental reflections; focus has a delay when the lens gets close to objects. The shot should not look refined and neat like a commercial ad; the overall texture should feel like real documentary footage casually shot while chasing a strange vision after accidentally entering late at night.",
+    "variables": [],
+    "referenceImageCount": 0,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/late-night-laundromat-glow-animation-mix-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_009",
+    "slug": "dark-pop-cyber-grunge-rap-music-video-minimax-h3",
+    "title": "Dark-Pop Cyber-Grunge Rap Music Video",
+    "category": "Other Inspiration",
+    "tags": [
+      "Visual Creative & Packaging"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Style: dark-pop / cyber-grunge / rap music video, realistic high-fashion texture, film magazine texture, high contrast but not cheap. Overall reference late 90s to early 00s independent magazines, copy paper, film scans, underground music posters, and zine collage aesthetics. The image has coarse grain, slight film shake, halftone dots, printing burrs, and scan misalignment. Editing rhythm is fast, using only hard cuts, no fades or soft transitions. Text packaging style and texture reference Image 1.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/dark-pop-cyber-grunge-rap-music-video-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_010",
+    "slug": "green-screen-to-fairy-tale-background-minimax-h3",
+    "title": "Green Screen To Fairy Tale Background",
+    "category": "Other Inspiration",
+    "tags": [
+      "Visual Creative & Packaging"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "text_to_video",
+    "prompt": "Remove the green screen background from @Video 1, turning it into a fairy-tale background similar to @Video 2. The background elements must perfectly match the character's movements in Video 1. Modify the lighting on the character in Video 1 to make it completely match the background.",
+    "variables": [],
+    "referenceImageCount": 0,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/green-screen-to-fairy-tale-background-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_011",
+    "slug": "dynamic-poster-video-with-sound-minimax-h3",
+    "title": "Dynamic Poster Video With Sound",
+    "category": "Other Inspiration",
+    "tags": [
+      "Visual Creative & Packaging"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Produce a dynamic poster video. Overall, keep the original image's gallery white frame, inner frame, red-white-black color scheme, 3D figurine feel, and layout structure unchanged. When the text appears, pair it with a lively text entrance sound effect.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/dynamic-poster-video-with-sound-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_012",
+    "slug": "seaside-market-with-animated-highlights-minimax-h3",
+    "title": "Seaside Market With Animated Highlights",
+    "category": "Other Inspiration",
+    "tags": [
+      "Visual Creative & Packaging"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "text_to_video",
+    "prompt": "16:9 horizontal video, total duration about 10~15 seconds, all 4 shots, each shot about 3 seconds, connected with fast-paced hard cuts. The footage is live-action smartphone imagery of a \"seaside market.\" The background includes light-colored stalls, sunshades, shell ornaments, a cold drink stall, cloth curtains blowing in the sea breeze, distant sandy beach, and light blue sea surface. The overall atmosphere is bright, light, and strongly summery. The photographer's right hand, holding a thin cyan-blue pen in a normal, natural, correct writing grip, enters from the bottom of the frame. Each shot points to only one real-world object. The pointed object entirely transforms into rough hand-drawn 2D animation, while all other background and non-pointed elements remain live-action.",
+    "variables": [],
+    "referenceImageCount": 0,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/seaside-market-with-animated-highlights-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_015",
+    "slug": "high-end-motion-graphics-brand-film-minimax-h3",
+    "title": "High-End Motion Graphics Brand Film",
+    "category": "Other Inspiration",
+    "tags": [
+      "Motion Graphics & VFX"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "text_to_video",
+    "prompt": "Create a 15-second high-end flat motion graphics brand film for the AI brand \"MiniMax H3\". [Text that must be accurately displayed] Brand Name: MiniMax H3 Brand Slogan: Intelligence With Everyone Apart from the above two sets of text, no other readable text should appear in the visuals. [Core Concept] \"One becomes everyone.\" Intelligence starts from a tiny node, and through connection, sharing, and co-growth, forms an open intelligence network belonging to everyone. Establish an original brand visual system using three basic elements:",
+    "variables": [],
+    "referenceImageCount": 0,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/high-end-motion-graphics-brand-film-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_016",
+    "slug": "chinese-dynamic-typography-experimental-video-minimax-h3",
+    "title": "Chinese Dynamic Typography Experimental Video",
+    "category": "Other Inspiration",
+    "tags": [
+      "Motion Graphics & VFX"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "text_to_video",
+    "prompt": "Overall, it is an experimental video of Chinese dynamic typography on a completely black background. Only white Chinese text is allowed in the frame, with a minimal amount of dark red text for misalignment or emphasis. No characters, scenery, photos, illustrations, icons, products, logos, 3D objects, English titles, fixed UI, numbers, timers, borders, grids, or any decorative graphics are allowed. This is not an ordinary subtitle video, but a high-density kinetic typography short film with \"Chinese text itself\" as the sole protagonist. The text rapidly appears, enlarges, rotates, compresses, collides, decomposes, proliferates, inverts, and reorganizes on the dark plane. The overall style resembles Chinese dynamic typography experimental videos, text motion showreels, or opening visuals for music events made by graphic designers. The temperament is dark, calm, sharp, rational, inorganic, slightly aggressive, but maintains a high-end, restrained, and unified feel.",
+    "variables": [],
+    "referenceImageCount": 0,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/chinese-dynamic-typography-experimental-video-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_017",
+    "slug": "red-and-cyan-closed-rectangles-minimax-h3",
+    "title": "Red And Cyan Closed Rectangles",
+    "category": "Other Inspiration",
+    "tags": [
+      "Motion Graphics & VFX"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "text_to_video",
+    "prompt": "All boxes can only be complete, simple, continuous closed rectangles in red or cyan, with no decorations or nodes at the four vertices. 5. One box is not allowed to completely contain another box.",
+    "variables": [],
+    "referenceImageCount": 0,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/red-and-cyan-closed-rectangles-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_019",
+    "slug": "domestic-dispute-short-drama-minimax-h3",
+    "title": "Domestic Dispute Short Drama",
+    "category": "Other Inspiration",
+    "tags": [
+      "AI Narrative"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Indoor family quarrel short drama scene, vertical short drama texture, real human performance, Chinese family/small restaurant indoor environment, warm lighting, background with red decorations and calligraphy scrolls, shallow depth of field, strong emotions, tight editing rhythm. Performance requirements: Real short drama performance style, no exaggerated stage tone. Qin Haoxuan's tone is angry, aggrieved, and eager to refute; the middle-aged and elderly woman's tone is sharp, strong, and aggressive questioning. There is a strong sense of confrontation between the two, and the rhythm gradually escalates. Visual style: Vertical 9:16, mobile short drama texture, real-life shooting feel, shallow depth of field, indoor warm light, medium and close-up shots are the main focus, frequent shot/reverse-shot editing, background remains lifelike, no sci-fi, no ancient costume, no animation feel. Do not include any subtitles, text, platform watermarks, or stickers in the frame.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/domestic-dispute-short-drama-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_021",
+    "slug": "high-fashion-eyewear-advert-minimax-h3",
+    "title": "High-Fashion Eyewear Advert",
+    "category": "Other Inspiration",
+    "tags": [
+      "Product & E-commerce"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Generate a vertical 9:16 high-fashion eyewear advertisement, overall referencing the given video's storyboard rhythm, editing speed, white studio texture, and cool, fashionable atmosphere. The visuals are in a minimalist white studio, seamless white background, with a strong haute couture advertisement feel, clean, simple, handsome, avant-garde, international first-line fashion shoot texture. The main visual characters reference Image 1, two full-body female models, one Black female model, one European/American female model, maintaining their clothing's high-end feel, body posture, white studio lighting, fashion runway temperament, and overall cool attitude. Both wear futuristic high-end glasses, the glasses design references Image 3, emphasizing the wrap-around curved surface, sharp geometric cat-eye/goggle hybrid silhouette, mirror reflection, streamlined temple arms, and high-fashion accessory texture. The facial details of the two characters reference Image 2.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/high-fashion-eyewear-advert-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_022",
+    "slug": "ergonomic-chair-product-showcase-minimax-h3",
+    "title": "Ergonomic Chair Product Showcase",
+    "category": "Other Inspiration",
+    "tags": [
+      "Product & E-commerce"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Shot 1: High-end office Herman Miller black ergonomic chair 360-degree display. Close-up of breathable mesh back with air flow visualization. Shot 2: Lumbar support + ergonomic curve engineering animation. Multi-dimensional adjustment armrest/seat height demonstration. Shot 3: Designer/programmer/creative professional long-term office scene, posture relaxed and natural. Shot 4: 3D skeletal support schematic for sitting without fatigue. Shot 5: Spatial aesthetics interior display. Ending with the on-screen text \"Inspiration and Comfort Online Simultaneously\" appearing. High-end minimalist, cool color tone, professional futuristic feel, slow-paced camera movement. Product details reference Image 1, product image reference Image 2.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/ergonomic-chair-product-showcase-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_024",
+    "slug": "dynamic-product-landing-page-scrolling-minimax-h3",
+    "title": "Dynamic Product Landing Page Scrolling",
+    "category": "Other Inspiration",
+    "tags": [
+      "Digital & Game Creative"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "A website page, website page UI design, website motion effects, video demonstrates smooth webpage downward scrolling effect. An extremely explosive and dynamic product official website style product landing page UI/UX demonstration video, the core display subject is the product Image 1. The page uses rugged, powerful, slanted extra-large sans-serif fonts for bold typography. Background has highly dynamic light and shadow, dark carbon fiber or sporty breathable mesh textures interweaving and transforming. The video demonstrates a rhythmically compact, powerful webpage downward scrolling effect, and strong visual zoom and color inversion UI interaction actions on mouse hover.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/dynamic-product-landing-page-scrolling-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_025",
+    "slug": "website-ui-simulation-with-car-light-minimax-h3",
+    "title": "Website UI Simulation With Car Light",
+    "category": "Other Inspiration",
+    "tags": [
+      "Digital & Game Creative"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Simulate website UI design. First, the title at the top slides down to appear, then the text fields below slide up. The car lights change from dark to red.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/website-ui-simulation-with-car-light-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_028",
+    "slug": "robotic-arm-pick-and-place-demo-minimax-h3",
+    "title": "Robotic Arm Pick And Place Demo",
+    "category": "Other Inspiration",
+    "tags": [
+      "Industrial & Embodied AI"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "text_to_video",
+    "prompt": "Fixed shot, the robotic arm descends, grabs a red block, moves it forward a distance, and places it down.",
+    "variables": [],
+    "referenceImageCount": 0,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/robotic-arm-pick-and-place-demo-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_029",
+    "slug": "office-background-replacement-for-robotic-demo-minimax-h3",
+    "title": "Office Background Replacement For Robotic Demo",
+    "category": "Other Inspiration",
+    "tags": [
+      "Industrial & Embodied AI"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "text_to_video",
+    "prompt": "Background modification prompt: Replace the desktop in the original video with a standard office workstation desk. Replace the overall background with an office environment featuring blinds and metal filing cabinets. The perspective and proportions of the new desk must completely match the original shot. The desktop material must naturally inherit the light and shadow projection from the original video; the edge shadows and highlight direction must strictly match the original scene's light source. The depth of field blur for the background blinds and filing cabinets must align with the original video's focus, maintaining the original spatial depth. During this process, the original video's camera motion trajectory, the robotic arm's complete motion timing and speed, the relative positions and spatial occlusion relationships of other items in the frame, and the overall lighting atmosphere must remain 100% unchanged, ensuring the replaced elements seamlessly integrate with the original footage.",
+    "variables": [],
+    "referenceImageCount": 0,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/office-background-replacement-for-robotic-demo-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_030",
+    "slug": "claymation-fox-s-heroic-leap-minimax-h3",
+    "title": "Claymation Fox's Heroic Leap",
+    "category": "Other Inspiration",
+    "tags": [
+      "Animation & Stylized"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Claymation style. A galloping fox rushes to the edge of a cliff and leaps into the air without hesitation, performing a highly dramatic, slow-motion heroic leap over a massive lava canyon. The camera rapidly sweeps past beneath the fox's belly mid-air (highly dynamic camera movement), perfectly showcasing the terrifying depth of the abyss and the dynamic moment of the fox's clay body stretching to its limit in the air.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/claymation-fox-s-heroic-leap-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_031",
+    "slug": "fateful-xianxia-character-sequence-minimax-h3",
+    "title": "Fateful Xianxia Character Sequence",
+    "category": "Other Inspiration",
+    "tags": [
+      "Animation & Stylized"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Use Image 2 as a fixed character reference, maintaining consistency of black half-tied long hair, silver hollow hair crown, dark blue hair ribbon, light layered Hanfu, semi-transparent blue outer robe, dark blue waist seal, silver floral buckle ornament, and long tassels. Use Image 1 as a reference for shot storyboarding and rhythm. The visuals are high-quality 4K 16:9 Guofeng 3D, with a film-grade xianxia texture,热血、庄严、宿命感强. The shots sequentially express the content in the storyboard, ensuring natural camera movement and transitions between each shot, it cannot be like a ppt. Character face reveals can only be close-ups or extreme close-ups, long shots can only be back views, side-back views, or environmental empty shots, no front-facing long shots.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/fateful-xianxia-character-sequence-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_032",
+    "slug": "otome-game-male-lead-pv-minimax-h3",
+    "title": "Otome Game Male Lead PV",
+    "category": "Other Inspiration",
+    "tags": [
+      "Animation & Stylized"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Generate an otome game male lead character PV. Character reference image: Use Image 2 as a strict reference for the character's identity. Please maintain consistency in the same character's face, hairstyle, body proportions, costume design, material details, and otome game CG texture.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/otome-game-male-lead-pv-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_033",
+    "slug": "first-person-fps-gameplay-simulation-minimax-h3",
+    "title": "First-Person FPS Gameplay Simulation",
+    "category": "Other Inspiration",
+    "tags": [
+      "Animation & Stylized"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Shot: First-person perspective · Eye-level height · Handheld game camera. Visuals: The visuals simulate a player operating a modern warfare FPS game, holding an assault rifle with both hands and slowly advancing on the outskirts of a military base. The player moves forward along the road beside cover, the crosshair sweeps across the passage ahead, pauses briefly to fire a few shots at a distant target point, then continues to press forward, resembling ordinary player real gameplay footage. Lighting: The cold natural light of a modern military base interweaves with smoke and firelight, the picture is realistic and clear, with AAA game texture for metal firearms and battlefield dust/fog. Camera Movement: The camera has slight handheld shake following player movement, first slowly advancing, then small left-right observations, slight recoil shake when firing, finally continuing to steadily advance forward.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/first-person-fps-gameplay-simulation-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_034",
+    "slug": "otome-visual-novel-interface-transition-minimax-h3",
+    "title": "Otome Visual Novel Interface Transition",
+    "category": "Other Inspiration",
+    "tags": [
+      "Animation & Stylized"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Use Image 1 as the first frame, Image 2 as the strict final frame, to generate a transition video for an otome visual novel interface. Overall feel: high-end Chinese otome romance interactive interface, an ambiguous moment before and after a performance, naturally transitioning from \"choosing to watch his performance\" to \"Han Xu is drawn by the heroine's words, showing an intrigued reaction\". UI text, options, and dialogue boxes appear in an exquisite otome-style manner, with smooth transitions and an ambiguous yet restrained mood.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/otome-visual-novel-interface-transition-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_036",
+    "slug": "multi-reference-shot-rhythm-and-style-minimax-h3",
+    "title": "Multi-Reference Shot Rhythm And Style",
+    "category": "Other Inspiration",
+    "tags": [
+      "Multi-Asset Reference"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Image 1 Image 2 Image 3 Image 4 Image 5 Image 6, strictly reference the shot rhythm, transition style, and music of the example video @Video 1.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/multi-reference-shot-rhythm-and-style-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_037",
+    "slug": "real-world-with-minecraft-style-elements-minimax-h3",
+    "title": "Real World With Minecraft-Style Elements",
+    "category": "Other Inspiration",
+    "tags": [
+      "Multi-Asset Reference"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Keep the buildings, pedestrians, and overall environment from Video 1 in a real-world style. Transform only the trees and cars in Video 1 into a 3D pixel or voxel block style (Minecraft style), referencing Image 1. The motion trajectories of the pixelated objects should be normal, retaining the real environment's shadows and transmitted light. Overall effect reference Video 2.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/real-world-with-minecraft-style-elements-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_039",
+    "slug": "playful-kitchen-foam-fight-minimax-h3",
+    "title": "Playful Kitchen Foam Fight",
+    "category": "Other Inspiration",
+    "tags": [
+      "Character/Motion/Camera Reference"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "The character's actions, expressions, and performance rhythm in Image 1 strictly reference input Video 1. A boy stands at the sink on the right side of the frame and hands a washed plate to the girl on the left side of the frame, then suddenly turns and flicks dish soap foam with his right hand towards the girl at the left edge of the frame. The girl, startled, immediately counterattacks, and the two begin happily splashing foam at each other and dodging, accompanied by loud laughter.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/playful-kitchen-foam-fight-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_041",
+    "slug": "capybara-suit-pyramid-sequence-minimax-h3",
+    "title": "Capybara Suit Pyramid Sequence",
+    "category": "Other Inspiration",
+    "tags": [
+      "Character/Motion/Camera Reference"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "text_to_video",
+    "prompt": "Reference Video 1 for action imitation. Fixed wide-angle shot, replace the three men in suits in the original video with three highly realistic capybaras. The capybaras must strictly follow the original video's motion trajectory: quickly lie down on the floor in sequence, then the leftmost capybara jumps to the middle position, the middle capybara rolls to the far left, then the middle capybara rolls to the far right, the rightmost capybara jumps to the middle, and finally the middle capybara jumps onto the backs of the other two, stacking into a pyramid shape. Maintain the original fixed camera position. Ensure the capybaras' fur texture and lighting integrate with the environment.",
+    "variables": [],
+    "referenceImageCount": 0,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/capybara-suit-pyramid-sequence-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_042",
+    "slug": "voice-clone-and-transfer-minimax-h3",
+    "title": "Voice Clone And Transfer",
+    "category": "Other Inspiration",
+    "tags": [
+      "Voice Cloning"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "text_to_video",
+    "prompt": "Character speaking: Follow the wind, live free.Leave worries behind, enjoy the moment, voice reference Audio 1",
+    "variables": [],
+    "referenceImageCount": 0,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/voice-clone-and-transfer-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_043",
+    "slug": "add-a-teammate-in-uniform-minimax-h3",
+    "title": "Add A Teammate In Uniform",
+    "category": "Other Inspiration",
+    "tags": [
+      "Character & Object Editing"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "text_to_video",
+    "prompt": "Add a person wearing the same team uniform on the left side of the frame, with movements consistent with the others.",
+    "variables": [],
+    "referenceImageCount": 0,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/add-a-teammate-in-uniform-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_044",
+    "slug": "swap-child-for-dog-and-change-jacket-minimax-h3",
+    "title": "Swap Child For Dog And Change Jacket",
+    "category": "Other Inspiration",
+    "tags": [
+      "Character & Object Editing"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Replace the child at the very back in Video 1 with the golden retriever from Image 1. Change the khaki jacket worn by the leftmost child in Video 1 to the denim jacket from Image 2.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/swap-child-for-dog-and-change-jacket-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_046",
+    "slug": "dialogue-and-voice-tone-modification-minimax-h3",
+    "title": "Dialogue And Voice Tone Modification",
+    "category": "Other Inspiration",
+    "tags": [
+      "Audio & Dialogue Editing"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "text_to_video",
+    "prompt": "Change the line spoken by the girl in @Video 1 from: \"We can't be together. It's not about not loving each other, it's that we really can't make it to the end.\" to the line from Audio 1: \"Don't go, okay? This time, let's not let go of each other.\", and slightly adjust the corresponding performance.",
+    "variables": [],
+    "referenceImageCount": 0,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/dialogue-and-voice-tone-modification-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_047",
+    "slug": "high-precision-instruction-following-minimax-h3",
+    "title": "High-Precision Instruction Following",
+    "category": "Other Inspiration",
+    "tags": [
+      "Precise Instruction Following"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "text_to_video",
+    "prompt": "Replace the newspaper in the reference video with a green-covered book; change the chair the person is sitting on to a red sofa; remove the sunglasses the person is wearing, keeping the face clear; remove the car burning effect, keeping the vehicle in a normal state; change the photo the person takes out from their chest to a small black notebook; and simultaneously add a tree on the left side of the frame.",
+    "variables": [],
+    "referenceImageCount": 0,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/high-precision-instruction-following-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_048-2",
+    "slug": "high-precision-instruction-following-2-minimax-h3",
+    "title": "High-Precision Instruction Following",
+    "category": "Other Inspiration",
+    "tags": [
+      "Precise Instruction Following"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "text_to_video",
+    "prompt": "Referencing the video, replace the canned drink that appears at the beginning of the video with Coca-Cola; change the originally glowing \"FamilyMart\" convenience store sign in the background to a \"Hui Hui\" sign; also uniformly replace all the snacks in the plastic bag at the end of the video with Coca-Cola cans, and finally change the character's closing line from \"Bought some snacks\" to \"Bought a bunch of Cokes.\"",
+    "variables": [],
+    "referenceImageCount": 0,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/high-precision-instruction-following-minimax-h3-a155d2413255c4a9",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_049",
+    "slug": "precise-instruction-following-minimax-h3",
+    "title": "Precise Instruction Following",
+    "category": "Other Inspiration",
+    "tags": [
+      "Precise Instruction Following"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Two magicians stand on a stage facing the audience performing a \"swap\" magic trick: Both wave their magic wands simultaneously, and a puff of smoke rises. After the smoke clears, the colors of their suits have swapped—the person on the left now wears a white suit, and the person on the right now wears a black suit, but the colors of their gloves remain unchanged. The two bow to thank the audience, and the red curtain behind them closes, transitioning from deep red to deep blue.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/precise-instruction-following-minimax-h3",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  },
+  {
+    "id": "minimax-h3-mmh3_050-2",
+    "slug": "precise-instruction-following-2-minimax-h3",
+    "title": "Precise Instruction Following",
+    "category": "Other Inspiration",
+    "tags": [
+      "Precise Instruction Following"
+    ],
+    "model": "minimax-h3",
+    "domain": "video",
+    "inputMode": "single_image_to_video",
+    "prompt": "Add orange-yellow hand-drawn doodles like those in Image 1 around the two people in Video 1. As the two people in Video 1 get closer, the hand-drawn doodles increase, starting as small sparks and turning into very bright light. When the two people in Video 1 kiss, the hand-drawn doodles feature pink brushstrokes.",
+    "variables": [],
+    "referenceImageCount": 1,
+    "source": {
+      "caseUrl": "https://imagepromptgallery.com/cases/precise-instruction-following-minimax-h3-0e72adee65620083",
+      "attribution": "Atlas Cloud Prompt Library"
+    }
+  }
+]
